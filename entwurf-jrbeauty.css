@@ -564,3 +564,8 @@ p.motto{font-family:'Playfair Display',serif;font-weight:500;font-size:30px;line
 
 .laufband span,.laufband span.hohl{font-weight:500;color:var(--ink);-webkit-text-stroke:0}
 .laufband span.s{color:var(--gold)}
+
+.laufband{padding:24px 0}
+.laufband span,.laufband span.hohl{font-size:clamp(20px,2.3vw,34px);padding:0 26px;letter-spacing:.04em}
+.laufband span.s{font-size:clamp(14px,1.3vw,20px)}
+.laufband .bildchen{width:clamp(64px,6vw,96px);height:clamp(42px,4vw,62px)}
