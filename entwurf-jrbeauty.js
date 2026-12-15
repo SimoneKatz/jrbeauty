@@ -49,11 +49,11 @@ function heroLinien(){
   document.querySelectorAll('.h1stick').forEach(h=>{
     const t=h.querySelector('.txt'),u=h.querySelector('.unten'),g=u&&u.querySelector('.line'),l=h.querySelector('.hl'),h1=t&&t.querySelector('h1');
     if(!t||!u||!g||!l||!h1)return;
-    h1.style.fontSize='';l.style.top='';
+    h1.style.fontSize='';l.style.top='';u.style.top='';
     if(innerWidth<821)return;
     const gold=()=>t.offsetTop+u.offsetTop+g.offsetTop, unterkante=()=>t.offsetTop+h1.offsetTop+h1.offsetHeight;
-    let fs=parseFloat(getComputedStyle(h1).fontSize);
-    while(gold()-14<unterkante()+24&&fs>30){fs-=1;h1.style.fontSize=fs+'px';}
+    
+    if(gold()-14<unterkante()+24)u.style.top=(u.offsetTop+(unterkante()+24)-(gold()-14))+'px';
     l.style.top=(gold()-14)+'px';
   });
 }
