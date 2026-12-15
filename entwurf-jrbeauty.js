@@ -90,3 +90,8 @@ l.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.rep
  const um=()=>{const o=b.classList.toggle('offen');b.setAttribute('aria-expanded',o);setTimeout(()=>dispatchEvent(new Event('resize')),520)};
  b.addEventListener('click',e=>{if(e.target.closest('a'))return;um()});b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();um()}})});
  document.querySelectorAll('.gruppe .l > p').forEach(p=>{if(p.nextElementSibling&&p.nextElementSibling.classList.contains('gruppe-hinweis'))return;const h=document.createElement('div');h.className='gruppe-hinweis';h.textContent='Für Details auf + klicken';p.after(h)})})();
+
+
+(function(){var v=document.querySelectorAll('.vorhang');if(!v.length||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.intersectionRatio>=.35)e.target.classList.add('auf');else if(e.intersectionRatio===0)e.target.classList.remove('auf')})},{threshold:[0,.35]});
+v.forEach(function(x){io.observe(x)})})();
