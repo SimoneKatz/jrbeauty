@@ -632,3 +632,12 @@ html.hd .h1stick.auf .vid>*{animation:sanftBild 2.4s cubic-bezier(.16,1,.3,1) 1.
 
 .hdr a.termin{background:var(--gold)!important;color:#fff!important;border-color:var(--gold)!important}
 .hdr a.termin:hover{background:#23262D!important;border-color:#23262D!important}
+
+@media (min-width:821px){
+.gruppe .l{padding-top:64px;padding-bottom:80px}
+.gruppe .l b{margin-bottom:10px}
+.gruppe .l h2{margin:0 0 10px}
+.gruppe .l p{margin:0}
+.gruppe-hinweis{margin-top:14px}
+.gruppe .l .bild{flex:none;height:260px;min-height:0;margin-top:24px}
+}
