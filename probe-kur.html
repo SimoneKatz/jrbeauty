@@ -49,6 +49,30 @@
 .mb-ruhig .n{font-family:Jost,sans-serif;font-weight:500;font-size:15px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink)}
 @media (max-width:820px){.mb-ruhig{gap:14px 24px;padding:28px 6%}.mb-ruhig .k{width:100%;text-align:center}}
 @media (prefers-reduced-motion:reduce){.mb-lauf .spur{animation:none}}
+.hv{position:absolute;width:250px;border-radius:44px;padding:10px;box-shadow:0 40px 70px rgba(0,0,0,.25),inset 0 0 0 2px rgba(255,255,255,.08)}
+.hv .tk{position:absolute;width:4px;border-radius:2px;background:inherit;filter:brightness(.85)}
+.hv .t1{left:-3px;top:110px;height:30px}.hv .t2{left:-3px;top:150px;height:52px}.hv .t3{right:-3px;top:130px;height:74px}
+.hv .screen{position:relative;border-radius:35px;overflow:hidden;background:#efe7dd;display:flex;flex-direction:column}
+.hv .sbar{height:40px;display:flex;align-items:center;justify-content:space-between;padding:6px 22px 0 26px;background:#f6f6f6;font-family:Jost,sans-serif;font-weight:600;font-size:13px;color:#111}
+.hv .island{position:absolute;left:50%;top:9px;width:84px;height:24px;border-radius:14px;background:#000;transform:translateX(-50%)}
+.hv .sym{display:flex;gap:6px;align-items:center}
+.hv .sig{display:flex;gap:2px;align-items:flex-end;height:10px}.hv .sig b{width:3px;background:#111;border-radius:1px}.hv .sig b:nth-child(1){height:4px}.hv .sig b:nth-child(2){height:6px}.hv .sig b:nth-child(3){height:8px}.hv .sig b:nth-child(4){height:10px}
+.hv .akku{width:20px;height:10px;border:1.5px solid #111;border-radius:3px;position:relative;box-sizing:border-box}.hv .akku::after{content:"";position:absolute;inset:1px 4px 1px 1px;background:#111;border-radius:1px}
+.hv .wa-kopf{display:flex;align-items:center;gap:9px;padding:6px 14px 10px 10px;background:#f6f6f6;border-bottom:1px solid #e3e3e3;font-family:Jost,sans-serif}
+.hv .zur{font-size:26px;line-height:1;color:#0a7cff;margin-top:-3px}
+.hv .av{width:32px;height:32px;border-radius:50%;object-fit:contain;background:#fff;border:1px solid #e5e0d6;padding:3px;box-sizing:border-box}
+.hv .wa-kopf b{display:block;font-size:14px;color:#111}.hv .wa-kopf span{font-size:11px;color:#8a8a8a}
+.hv .h-chat{background:#efe7dd;border-radius:0;min-height:0;padding:16px 12px 26px;flex:1}
+.hv .h-msg{font-size:13px}
+.hv .eingabe{display:flex;align-items:center;gap:8px;padding:8px 10px 6px;background:#f6f6f6}
+.hv .eingabe span{flex:1;background:#fff;border:1px solid #e3e3e3;border-radius:16px;padding:6px 12px;font-family:Jost,sans-serif;font-size:12px;color:#aaa}
+.hv .mic{width:26px;height:26px;border-radius:50%;background:#B08D57;position:relative}.hv .mic::after{content:"";position:absolute;left:10px;top:6px;width:6px;height:10px;border-radius:3px;background:#fff}
+.hv .homebar{height:18px;background:#f6f6f6;position:relative}.hv .homebar::after{content:"";position:absolute;left:50%;top:6px;width:90px;height:4px;border-radius:2px;background:#111;transform:translateX(-50%)}
+.kh .hv{right:0;top:190px}
+.hv{background:linear-gradient(135deg,#d9c29a,#b08d57 45%,#e7d4b0 70%,#a07f4c)}
+.hv .h-chat{padding-bottom:70px}
+.hv img.av{width:32px!important;height:32px!important;min-width:0!important;max-width:32px!important;position:static!important;flex:0 0 32px;transform:none!important}
+@media (max-width:820px){.kh .hv{position:relative;right:auto;top:auto;margin-top:-8px;align-self:flex-end;width:230px}}
 </style>
 </head>
 <body class="unterseite">
@@ -77,9 +101,15 @@
         <div class="kpunkte"><i class="voll">✓</i><i class="voll">✓</i><i class="voll">✓</i><i></i><i></i><i></i></div>
         <div class="stand">Termin 3 von 6</div>
       </div>
-      <div class="handy">
-        <div class="h-kopf"><b>JR Beauty</b><span>Jessica Raabe</span></div>
-        <div class="h-chat"><div class="h-msg">Liebe Frau M., schön, dass Sie heute da waren! Mein Pflegetipp für Sie: die nächsten 3–4 Tage die Essence mit Panthenol auftragen. Bis in drei Wochen, Jessica<small>15:42 ✓✓</small></div></div>
+      <div class="handy hv">
+        <i class="tk t1"></i><i class="tk t2"></i><i class="tk t3"></i>
+        <div class="screen">
+          <div class="sbar"><span class="uhr">15:42</span><span class="island"></span><span class="sym"><i class="sig"><b></b><b></b><b></b><b></b></i><i class="akku"></i></span></div>
+          <div class="wa-kopf"><span class="zur">‹</span><img class="av" src="bilder/jr-logo-gold.png" alt=""><div><b>JR Beauty</b><span>online</span></div></div>
+          <div class="h-chat"><div class="h-msg">Liebe Frau M., schön, dass Sie heute da waren! Mein Pflegetipp für Sie: die nächsten 3–4 Tage die Essence mit Panthenol auftragen. Bis in drei Wochen, Jessica<small>15:42 ✓✓</small></div></div>
+          <div class="eingabe"><span>Nachricht</span><i class="mic"></i></div>
+          <div class="homebar"></div>
+        </div>
       </div>
       <div class="kbsp">Beispiel</div>
     </div>
