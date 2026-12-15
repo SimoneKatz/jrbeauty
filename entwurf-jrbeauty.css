@@ -556,3 +556,7 @@ p.motto{font-family:'Playfair Display',serif;font-weight:500;font-size:30px;line
 @media (max-width:820px){.ausschnitt .as-lauf{height:220vh}.ausschnitt .as-mitte{grid-template-columns:1fr}.ausschnitt .as-plan{display:none}.ausschnitt .as-zeile p{font-size:15px}.ausschnitt .as-satz{font-size:38px}.ausschnitt .as-buehne{padding:8vh 7vw;gap:4vh}}
 @media (prefers-reduced-motion:reduce){.ausschnitt .as-satz{transform:none;filter:none;opacity:1}}
 .mg-bsp{margin-top:8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8a8f98}
+
+
+.netz-l .riesig{font-size:clamp(36px,4.4vw,70px)!important}
+@media (max-width:820px){.netz-l .riesig,.kopf .riesig{font-size:clamp(30px,9.4vw,40px)!important}}
