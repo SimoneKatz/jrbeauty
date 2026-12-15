@@ -1,8 +1,8 @@
 const $=id=>document.getElementById(id);
 const hdr=$('hdr'),spur=$('spur');
 const lerp=(a,b,t)=>a+(b-a)*t, ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-if(spur){const woerter=['Anti-Aging-Kuren','Microneedling','LED-Licht','Exklusive Pflege','LPG','Vaterstetten'];
-const bl=['bilder/jr-12-liege-warm.jpg','bilder/jr-07-studioraum-warm.jpg','bilder/jr-02-spiegel-warm.jpg'];let html='';for(let r=0;r<4;r++)woerter.forEach((w,i)=>{html+='<span class="'+(i%2?'hohl':'')+'">'+w+'</span>'+(i%2?'<span class="s">✦</span>':'<img class="bildchen" src="'+bl[(i/2+r)%3]+'" alt="">')});spur.innerHTML=html;}
+// d69 15.12.: Laufband nur Text, Behandlungen, ohne Bildchen (Simone: Klick „Behandlungen, nur Text“)
+if(spur){const woerter=['Anti-Aging-Kuren','Microneedling','LPG','LED-Licht','Vaterstetten'];let html='';for(let r=0;r<6;r++)woerter.forEach(w=>{html+='<span>'+w+'</span><span class="s">✦</span>'});spur.innerHTML=html;}
 const HV=new URLSearchParams(location.search).get('hero')||'d';
 function rahmenStart(st){const w=innerWidth,h=st.clientHeight,hh=w<=820?68:92;if(HV==='b')return rahmenZiel(st);if(HV==='d'&&w<=820)return rahmenZiel(st);if(HV==='d'&&w>820)return {l:w*.5+12,t:hh+40,r:28,b:40};if(HV==='c'&&w>820)return {l:w*.22,t:hh+50,r:w*.22,b:50};return {l:w*.05,t:hh+20,r:w*.05,b:w<=820?h*.05:28}}
 function rahmenZiel(st){const w=innerWidth,h=st.clientHeight,handy=w<=820,hh=handy?68:92;if(HV==='d'&&!handy)return rahmenStart(st);return handy?{l:w*.05,t:hh+14,r:w*.05,b:h*.46}:{l:w*.5+28,t:hh+30,r:w*.05,b:36}}
