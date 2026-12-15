@@ -80,7 +80,7 @@ l.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.rep
   l.style.paddingTop='';if(innerWidth<=820)return;
   for(let i=0;i<2;i++){const d=(ot(h,s)+cap(h))-(ot(nb,s)+cap(nb));l.style.paddingTop=Math.max(20,parseFloat(getComputedStyle(l).paddingTop)+d)+'px'}});
  addEventListener('resize',richte);addEventListener('load',richte);document.fonts&&document.fonts.ready.then(richte);richte()})();
-(()=>{document.querySelectorAll('.beh').forEach(b=>{if(!b.querySelector('p'))return;
+(()=>{document.querySelectorAll('.beh').forEach(b=>{if(!b.querySelector('.mehr-inhalt'))return;
  const a=document.createElement('a');a.className='zu-termin';a.href='#termin';a.textContent='Termin anfragen';b.appendChild(a);
  b.setAttribute('role','button');b.setAttribute('aria-expanded','false');b.tabIndex=0;
  const um=()=>{const o=b.classList.toggle('offen');b.setAttribute('aria-expanded',o);setTimeout(()=>dispatchEvent(new Event('resize')),520)};

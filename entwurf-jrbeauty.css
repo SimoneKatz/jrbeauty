@@ -617,3 +617,18 @@ html.hd .h1stick.auf .vid>*{animation:sanftBild 2.4s cubic-bezier(.16,1,.3,1) 1.
 .gruppe .l .bild{min-height:340px}
 .beh{justify-content:flex-start;padding-top:30px;padding-bottom:30px}
 .beh::after{top:30px;margin-top:-4px}
+
+.beh h3{justify-content:space-between;gap:20px;width:100%}
+.beh .preis{font-family:Jost,sans-serif;font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:none;color:var(--gold);white-space:nowrap}
+.beh p{max-height:none;opacity:1;margin:0!important;transition:none}
+.beh .mehr-inhalt{max-height:0;overflow:hidden;opacity:0;transition:max-height .6s ease,opacity .4s}
+.beh.offen .mehr-inhalt{max-height:520px;opacity:1}
+.beh .mehr-inhalt p{margin-top:12px!important;font-size:16px;line-height:1.65;max-width:560px}
+.beh .ideal{margin-top:12px;font-size:14px;color:#555}
+.beh .ideal b{font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-right:8px}
+.beh .vn{display:flex;gap:10px;margin-top:16px}.beh .vn figure{margin:0;position:relative}
+.beh .vn img{width:96px;height:96px;object-fit:cover;border-radius:6px;display:block}
+.beh .vn span{position:absolute;left:5px;bottom:5px;background:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase;padding:2px 6px;border-radius:20px}
+
+.hdr a.termin{background:var(--gold)!important;color:#fff!important;border-color:var(--gold)!important}
+.hdr a.termin:hover{background:#23262D!important;border-color:#23262D!important}
