@@ -825,3 +825,8 @@ footer.fuss{display:block;border-top:1px solid rgba(176,141,87,.45);background:v
 .fuss-ig{display:inline-flex;align-items:center;gap:10px}
 .fuss-unten{display:flex;justify-content:space-between;padding:26px 0 30px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a3a6ad}
 @media (max-width:820px){.fuss-sp{grid-template-columns:1fr;gap:30px;padding-bottom:40px}footer.fuss{padding-top:52px}.fuss-unten{flex-direction:column;gap:10px}}
+
+
+.ausschnitt .as-lauf{height:160vh}
+.ausschnitt .as-plan{height:min(40vh,340px)}
+@media (max-width:820px){.ausschnitt .as-lauf{height:170vh}}
