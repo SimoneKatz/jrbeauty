@@ -24,6 +24,7 @@
 .vorhang .kkarte,.vorhang .handy{opacity:0;transition:opacity .8s ease,translate .9s cubic-bezier(.2,.7,.2,1)}
 .vorhang .kkarte{translate:0 30px}.vorhang .handy{translate:0 40px}
 .vorhang.auf .r::after{transform:scaleX(0)}
+.vorhang:not(.auf) .kkarte,.vorhang:not(.auf) .handy{transition-duration:0s}
 .vorhang.auf .kkarte{opacity:1;translate:0 0;transition-delay:.75s}
 .vorhang.auf .handy{opacity:1;translate:0 0;transition-delay:1s}
 @media (max-width:820px){
@@ -94,7 +95,7 @@
 // Abschnitt B = Kopie von A mit Vorhang
 const a=document.getElementById('kur-a'),b=a.cloneNode(true);b.id='kur-b';b.classList.add('vorhang');
 document.getElementById('platz-b').replaceWith(b);
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('auf');io.unobserve(e.target)}}),{threshold:.35});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>=.35)e.target.classList.add('auf');else if(e.intersectionRatio===0)e.target.classList.remove('auf')}),{threshold:[0,.35]});
 a.classList.add('vorhang');io.observe(a);io.observe(b);
 </script>
 </body>
