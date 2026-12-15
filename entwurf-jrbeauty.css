@@ -569,3 +569,11 @@ p.motto{font-family:'Playfair Display',serif;font-weight:500;font-size:30px;line
 .laufband span,.laufband span.hohl{font-size:clamp(20px,2.3vw,34px);padding:0 26px;letter-spacing:.04em}
 .laufband span.s{font-size:clamp(14px,1.3vw,20px)}
 .laufband .bildchen{width:clamp(64px,6vw,96px);height:clamp(42px,4vw,62px)}
+
+html.hd .h1stick .txt h1{transform:translateY(70px)}
+html.hd .h1stick.auf .txt h1{animation:sanftHoch 2.2s cubic-bezier(.16,1,.3,1) .4s both}
+html.hd .h1stick .txt .unten .line,html.hd .h1stick .txt .unten .sub{transform:translateY(50px)}
+html.hd .h1stick.auf .txt .unten .line,html.hd .h1stick.auf .txt .unten .sub{animation:sanftHoch 2.2s cubic-bezier(.16,1,.3,1) .75s both}
+html.hd .h1stick.auf .vid>*{animation:sanftBild 2.4s cubic-bezier(.16,1,.3,1) 1.1s both}
+@keyframes sanftHoch{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes sanftBild{from{opacity:0;transform:translateX(-12%) scale(1.06)}to{opacity:1;transform:none}}
