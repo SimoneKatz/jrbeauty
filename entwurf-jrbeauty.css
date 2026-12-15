@@ -691,3 +691,5 @@ html.hd .h1stick.auf .vid>*{animation:sanftBild 2.4s cubic-bezier(.16,1,.3,1) 1.
 
 @media (min-width:821px){body.unterseite .hdr{padding-right:28px}}
 @media (min-width:821px){body.unterseite .h1stick .vl{top:76px}}
+
+@media (min-width:821px){body.unterseite .h1stick .txt h1{font-size:5.6vw}}
