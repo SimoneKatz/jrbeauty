@@ -72,3 +72,11 @@ l.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.rep
   zeilen.forEach((z,i)=>z.classList.toggle('an',i<j));offen.forEach((b,i)=>b.classList.toggle('an',i<j));
   if(hier){const ziel=j?offen[j-1]:da[da.length-1];if(ziel)hier.style.top=(ziel.offsetTop+ziel.offsetHeight/2-7)+'px'}}
  addEventListener('scroll',lauf,{passive:true});addEventListener('resize',lauf);lauf()})();
+
+(()=>{const gs=[...document.querySelectorAll('.gruppe')];if(!gs.length)return;
+ const cap=el=>{const cs=getComputedStyle(el),fs=parseFloat(cs.fontSize),lh=cs.lineHeight==='normal'?fs*1.2:parseFloat(cs.lineHeight);return (lh-0.708*fs)/2};
+ const ot=(el,s)=>{let y=0;while(el&&el!==s){y+=el.offsetTop;el=el.offsetParent}return y};
+ const richte=()=>gs.forEach(s=>{const l=s.querySelector('.l'),nb=l&&l.querySelector('b'),h=s.querySelector('.beh h3');if(!nb||!h)return;
+  l.style.paddingTop='';if(innerWidth<=820)return;
+  for(let i=0;i<2;i++){const d=(ot(h,s)+cap(h))-(ot(nb,s)+cap(nb));l.style.paddingTop=Math.max(20,parseFloat(getComputedStyle(l).paddingTop)+d)+'px'}});
+ addEventListener('resize',richte);addEventListener('load',richte);document.fonts&&document.fonts.ready.then(richte);richte()})();
