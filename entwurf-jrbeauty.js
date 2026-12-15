@@ -53,7 +53,11 @@ function heroLinien(){
     if(innerWidth<821)return;
     const gold=()=>t.offsetTop+u.offsetTop+g.offsetTop, unterkante=()=>t.offsetTop+h1.offsetTop+h1.offsetHeight;
     
-    if(gold()-14<unterkante()+24)u.style.top=(u.offsetTop+(unterkante()+24)-(gold()-14))+'px';
+    h.style.removeProperty('height');u.style.removeProperty('bottom');
+    if(gold()-14<unterkante()+24){const neu=u.offsetTop+(unterkante()+24)-(gold()-14);u.style.setProperty('top',neu+'px','important');u.style.setProperty('bottom','auto','important');
+      
+      const bt=u.querySelector('.btn'),unten=bt?Math.ceil(bt.getBoundingClientRect().bottom-h.getBoundingClientRect().top)+parseFloat(getComputedStyle(h.querySelector('.vid')).bottom||0):0;
+      if(unten>h.clientHeight)h.style.setProperty('height',unten+'px','important');}
     l.style.top=(gold()-14)+'px';
   });
 }
